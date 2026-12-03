@@ -2,6 +2,7 @@ import crypto from 'node:crypto';
 import type { NextFunction, Request, Response } from 'express';
 
 export const OWNER_EMAILS = [
+  'biafra.gianthub@gmail.com',
   'kchigozie37@gmail.com',
   'chigosbestupdate@gmail.com',
   'jochigos@gmail.com',

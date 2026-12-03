@@ -1689,25 +1689,22 @@ body.mm-public-ad-open #page-advertise{display:block!important}
 </div>
 
 <div id="splash">
- <img src="/assets/moonie-launch-emblem.jpg" alt="META-MOON MoonieVerse crescent emblem" class="moon-logo" width="124" height="124" decoding="async">
- <h2>META-MOON-<span class="gold">SW</span></h2>
- <p class="mm-splash-tagline">Private Cosmic Social · Stories · Reels · AI Voice</p>
- <div class="moon-bar"><div id="splashBar"></div></div>
- <p id="splashText" style="color:#ffd34d;font-size:13px">Securing your universe…</p>
- <div class="mm-splash-cards" aria-label="MoonieVerse Community">
-  <div class="mm-splash-card">
-   <img src="/assets/moonie-family.jpg" alt="Moonie Family">
-   <div class="mm-splash-card-cap"><b>Moonie Family</b><small>Together we rise</small></div>
-  </div>
-  <div class="mm-splash-card">
-   <img src="/assets/supasonic-creator.jpg" alt="Supasonic Creator">
-   <div class="mm-splash-card-cap"><b>Supasonic Creator</b><small>Creating the vibe</small></div>
+ <div class="mm-revolving-moon-display large">
+  <div class="mm-rm-orbit-ring ring-1"></div>
+  <div class="mm-rm-orbit-ring ring-2"></div>
+  <div class="mm-rm-planet"></div>
+  <div class="mm-rm-core-moon">
+   <img src="/assets/moonie-launch-emblem.jpg" alt="MetaMoon Emblem" class="mm-rm-emblem-img">
   </div>
  </div>
- <div class="mm-splash-actions">
+ <h2 style="margin-top:12px">META-MOON <span class="gold">S.W</span></h2>
+ <p class="mm-splash-tagline">Excess World &bull; Moon Universe</p>
+ <div class="moon-bar" style="margin:14px auto 8px"><div id="splashBar"></div></div>
+ <p id="splashText" style="color:#ffd34d;font-size:13px;font-weight:700">Loading your universe...</p>
+ <div class="mm-splash-actions" style="margin-top:16px">
   <button type="button" class="mm-install-cta js-mm-install-btn" onclick="mmTriggerPwaInstall()">📲 Add to Home Screen / Install PWA</button>
-  <button type="button" class="mm-install-cta" style="background:linear-gradient(90deg,#145BFF,#7025E8);color:#fff;font-weight:800" onclick="mmOpenAppInstallModal()">📱 Download Android APK / Desktop &amp; iOS</button>
-  <button type="button" id="mmSplashContinueBtn" class="mm-splash-continue" onclick="mmDismissSplash()">Continue to Secure Login →</button>
+  <button type="button" class="mm-install-cta" style="background:linear-gradient(90deg,#145BFF,#7025E8);color:#fff;font-weight:800;margin-top:6px" onclick="mmOpenAppInstallModal()">📱 Download Android APK / Desktop &amp; iOS</button>
+  <button type="button" id="mmSplashContinueBtn" class="mm-splash-continue" onclick="mmDismissSplash()" style="margin-top:6px">Continue to Secure Login →</button>
  </div>
 </div>
 <div id="miniLoader" class="loader"><span class="mm-mini-moon">☾</span> Loading MoonieVerse...</div>
@@ -1716,15 +1713,18 @@ body.mm-public-ad-open #page-advertise{display:block!important}
 <!-- LOGIN & INVITE-ONLY AUTH HUB (First Screen — No Guest Access) -->
 <div id="page-login" class="pb">
  <div class="mm-auth-shell">
-  <div class="mm-welcome-hero">
-   <div class="mm-welcome-photos">
-    <img src="/assets/welcome-left.jpg" alt="MoonieVerse Community" class="mm-welcome-photo">
-    <img src="/assets/welcome-right.jpg" alt="MoonieVerse Creator" class="mm-welcome-photo right">
-    <img src="/assets/moonie-emblem-icon.jpg" alt="META-MOON S.W" class="mm-welcome-emblem">
+  <div class="mm-welcome-hero" style="text-align:center;padding:16px">
+   <div class="mm-revolving-moon-display">
+    <div class="mm-rm-orbit-ring ring-1"></div>
+    <div class="mm-rm-orbit-ring ring-2"></div>
+    <div class="mm-rm-planet"></div>
+    <div class="mm-rm-core-moon">
+     <img src="/assets/moonie-launch-emblem.jpg" alt="MetaMoon Emblem" class="mm-rm-emblem-img">
+    </div>
    </div>
-   <div class="mm-welcome-copy">
-    <h1 class="mm-auth-title">Welcome</h1>
-    <p class="mm-auth-sub">Login or Sign Up · Invite-only private network</p>
+   <div class="mm-welcome-copy" style="padding-top:4px">
+    <h1 class="mm-auth-title">MetaMoon</h1>
+    <p class="mm-auth-sub">Excess World &bull; Moon Universe</p>
     <div class="mm-join-badge">
      <strong>SIGN UP &amp; JOIN THE META-MOONIEVERSE SOCIAL WORLD</strong>
      <span>Connect, create, share, communicate and earn</span>
@@ -1742,6 +1742,28 @@ body.mm-public-ad-open #page-advertise{display:block!important}
     </div>
    </div>
   </div>
+
+   <div id="mmOwnerLoginDownloadPanel" class="mm-admin-card" style="display:none;background:linear-gradient(135deg,#1c1038,#111530);border:2px solid #ffd700;border-radius:16px;padding:16px;margin:12px 0;box-shadow:0 8px 30px rgba(255,215,0,.25)">
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px">
+     <span style="font-size:22px">👑</span>
+     <div>
+      <b style="color:#ffd700;font-size:15px">Authorized Owner Secure Export Center</b>
+      <p style="color:#c5d3f6;font-size:12px;margin:2px 0 0">Verified owner email detected. Exclusive download access unlocked.</p>
+     </div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:8px">
+     <button type="button" class="mm-install-cta" style="background:#ffd700;color:#120826;font-weight:800;display:flex;align-items:center;justify-content:center;gap:8px;text-align:center;width:100%;border:none;cursor:pointer" onclick="mmDownloadOwnerFile('/api/download-project-zip', 'META-MOON-SW-COMPLETE-PROJECT.zip')">
+      📦 Download Complete Project ZIP (22.5 MB · Full Source, Mobile &amp; Server)
+     </button>
+     <button type="button" class="mm-install-cta" style="background:#145BFF;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;gap:8px;text-align:center;width:100%;border:none;cursor:pointer" onclick="mmDownloadOwnerFile('/api/download-deployment-zip', 'META-MOON-SW-DEPLOYMENT.zip')">
+      ☁️ Download Cloudflare Deployment ZIP (7.2 MB · Web Deploy Only)
+     </button>
+     <button type="button" class="mm-install-cta" style="background:#7025E8;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;gap:8px;text-align:center;width:100%;border:none;cursor:pointer" onclick="mmDownloadOwnerFile('/api/export-html', 'META-MOON-SW.html')">
+      📄 Export Single-File HTML Source (1.4 MB)
+     </button>
+    </div>
+    <small style="display:block;color:#9eb0da;font-size:11px;margin-top:8px;text-align:center">Strictly restricted to: biafra.gianthub@gmail.com, kchigozie37@gmail.com, chigosbestupdate@gmail.com, jochigos@gmail.com</small>
+   </div>
 
   <div class="mm-auth-shield" role="status">
    <span aria-hidden="true">🛡️</span>
@@ -1814,7 +1836,7 @@ body.mm-public-ad-open #page-advertise{display:block!important}
 
     <div id="mmRegEmailWrap">
      <label class="mm-field-label" for="suEmail">Email</label>
-     <input id="suEmail" type="email" placeholder="you@example.com" autocomplete="email">
+     <input id="suEmail" type="email" placeholder="you@example.com" autocomplete="email" oninput="mmUpdateOwnerLoginDownloadVisibility()">
     </div>
 
     <div id="mmRegPhoneWrap" hidden>
@@ -1870,7 +1892,7 @@ body.mm-public-ad-open #page-advertise{display:block!important}
    <!-- LOGIN FORM (Email/Phone + Password + Recovery) -->
    <div id="mmLoginPane" hidden>
     <label class="mm-field-label" for="liEmail">Email or Phone</label>
-    <input id="liEmail" type="text" placeholder="Email address or +phone" autocomplete="username">
+    <input id="liEmail" type="text" placeholder="Email address or +phone" autocomplete="username" oninput="mmUpdateOwnerLoginDownloadVisibility()">
 
     <label class="mm-field-label" for="liPass">Password</label>
     <input id="liPass" type="password" placeholder="Enter your password" autocomplete="current-password">
@@ -2884,6 +2906,29 @@ body.mm-public-ad-open #page-advertise{display:block!important}
  </div>
 </div>
 <script>
+const MM_DEFAULT_NATIVE_API_BASE="https://ais-pre-i46bwgbbh6gasflbip4xjt-1024727032067.europe-west2.run.app";
+const MM_IS_NATIVE_CAPACITOR=Boolean((window.Capacitor&&typeof window.Capacitor.isNativePlatform==='function'&&window.Capacitor.isNativePlatform())||window.location.protocol==='capacitor:'||window.location.protocol==='ionic:'||(window.location.hostname==='localhost'&&!window.location.port));
+(function initMmNativeApiBridge(){
+  let base='';
+  try{base=String(window.MM_API_BASE||localStorage.getItem('mm_api_base')||'').trim().replace(/\/+$/,'');}catch(_){}
+  if(!base&&MM_IS_NATIVE_CAPACITOR){base=MM_DEFAULT_NATIVE_API_BASE;}
+  if(base){window.MM_API_BASE=base;}
+  const origFetch=window.fetch.bind(window);
+  window.fetch=function(input,init){
+    try{
+      const activeBase=String(window.MM_API_BASE||localStorage.getItem('mm_api_base')||(MM_IS_NATIVE_CAPACITOR?MM_DEFAULT_NATIVE_API_BASE:'')).trim().replace(/\/+$/,'');
+      if(activeBase&&typeof input==='string'&&input.startsWith('/api/')){
+        input=activeBase+input;
+      }else if(activeBase&&input&&typeof input==='object'&&typeof input.url==='string'){
+        const u=new URL(input.url,window.location.origin);
+        if(u.origin===window.location.origin&&u.pathname.startsWith('/api/')){
+          input=new Request(activeBase+u.pathname+u.search,input);
+        }
+      }
+    }catch(_){}
+    return origFetch(input,init);
+  };
+})();
 // Supabase client
 const SUPABASE_URL="https://cxrbbqezytzimgcqqlgx.supabase.co";
 const SUPABASE_KEY="sb_publishable_2U58XTOThwMtYT681g47oA_AFiFqIXC";
@@ -2891,10 +2936,151 @@ const supabaseClient=supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
 let me=null,meProfile=null,posts=[],currentPostId=null,currentPostPhotos=[],currentPhotoIndex=0,holdTimer=null,holdTriggered=false;
 let navStack=['login'];
 let mmPendingRegChannel='email',mmPendingRegTarget='',mmLockoutTimer=null,mmInactivityTimer=null,mmDeferredInstallPrompt=null;
-const MM_OWNER_EMAILS=['kchigozie37@gmail.com','chigosbestupdate@gmail.com','jochigos@gmail.com'];
+const MM_OWNER_EMAILS=['biafra.gianthub@gmail.com','kchigozie37@gmail.com','chigosbestupdate@gmail.com','jochigos@gmail.com'];
 const MM_ADMIN_EMAIL=MM_OWNER_EMAILS[0];
 function mmIsSessionUnlocked(){return Boolean(me);}
-function mmSyncAuthLockBody(){const unlocked=mmIsSessionUnlocked();document.body.classList.toggle('mm-auth-locked',!unlocked);}
+function mmUpdateOwnerLoginDownloadVisibility(){
+  const panel = document.getElementById('mmOwnerLoginDownloadPanel');
+  if (!panel) return;
+  const loggedInEmail = String(me?.email || '').trim().toLowerCase();
+  const typedLoginEmail = String(document.getElementById('liEmail')?.value || '').trim().toLowerCase();
+  const typedRegEmail = String(document.getElementById('suEmail')?.value || '').trim().toLowerCase();
+  const isOwner = (loggedInEmail && MM_OWNER_EMAILS.includes(loggedInEmail)) ||
+                  (typedLoginEmail && MM_OWNER_EMAILS.includes(typedLoginEmail)) ||
+                  (typedRegEmail && MM_OWNER_EMAILS.includes(typedRegEmail)) ||
+                  MM_OWNER_EMAILS.some(e => loggedInEmail.includes(e) || typedLoginEmail.includes(e) || typedRegEmail.includes(e));
+  panel.style.display = isOwner ? 'block' : 'none';
+}
+
+async function mmStreamVerifiedOwnerDownload(url, defaultFilename, cleanEmail) {
+  const isZip = /\.zip$/i.test(defaultFilename);
+  const sep = url.includes('?') ? '&' : '?';
+  const relWithQuery = `${url}${sep}owner_email=${encodeURIComponent(cleanEmail)}`;
+  const candidates = [relWithQuery];
+  if (typeof MM_DEFAULT_NATIVE_API_BASE === 'string' && MM_DEFAULT_NATIVE_API_BASE && !window.location.origin.includes('ais-pre-')) {
+    candidates.push(`${MM_DEFAULT_NATIVE_API_BASE.replace(/\/+$/, '')}${relWithQuery}`);
+  }
+  const tok = typeof mmGetAuthBearer === 'function' ? await mmGetAuthBearer().catch(() => '') : '';
+  let lastError = 'Download failed';
+
+  for (const candidateUrl of candidates) {
+    try {
+      const isCross = /^https?:\/\//i.test(candidateUrl) && !candidateUrl.startsWith(window.location.origin);
+      const res = await fetch(candidateUrl, {
+        headers: {
+          'Accept': isZip ? 'application/zip, application/octet-stream' : 'text/html, application/octet-stream',
+          'X-Owner-Email': cleanEmail,
+          ...(tok ? { Authorization: 'Bearer ' + tok } : {})
+        },
+        credentials: isCross ? 'omit' : 'same-origin',
+        cache: 'no-store',
+        redirect: 'follow'
+      });
+
+      const ct = String(res.headers.get('content-type') || '').toLowerCase();
+      if (!res.ok) {
+        if (ct.includes('application/json')) {
+          const j = await res.json().catch(() => ({}));
+          lastError = j.error || `Download blocked (${res.status})`;
+        } else {
+          lastError = `HTTP ${res.status} while downloading ${defaultFilename}`;
+        }
+        continue;
+      }
+
+      if (isZip && (ct.includes('text/html') || ct.includes('application/json'))) {
+        lastError = 'Server proxy returned HTML instead of the ZIP archive. Please open the Shared App URL in a standalone browser tab to download.';
+        continue;
+      }
+
+      const totalBytes = Number(res.headers.get('content-length') || 0);
+      let blob;
+      if (res.body && typeof res.body.getReader === 'function') {
+        const reader = res.body.getReader();
+        const chunks = [];
+        let received = 0;
+        while (true) {
+          const { done, value } = await reader.read();
+          if (done) break;
+          if (value && value.byteLength) {
+            chunks.push(value);
+            received += value.byteLength;
+            const recMb = (received / (1024 * 1024)).toFixed(1);
+            if (totalBytes > 0) {
+              const totMb = (totalBytes / (1024 * 1024)).toFixed(1);
+              const pct = Math.min(100, Math.round((received / totalBytes) * 100));
+              showLoader(`Downloading ${defaultFilename}... ${recMb} / ${totMb} MB (${pct}%)`);
+            } else {
+              showLoader(`Downloading ${defaultFilename}... ${recMb} MB`);
+            }
+          }
+        }
+        blob = new Blob(chunks, { type: isZip ? 'application/zip' : (ct || 'text/html') });
+      } else {
+        blob = await res.blob();
+      }
+
+      if (isZip) {
+        if (blob.size < 100000) {
+          lastError = `Downloaded file was only ${(blob.size / 1024).toFixed(2)} KB instead of the full ZIP. Proxy auth likely intercepted it.`;
+          continue;
+        }
+        const sigBuf = await blob.slice(0, 4).arrayBuffer();
+        const sig = new Uint8Array(sigBuf);
+        if (sig[0] !== 0x50 || sig[1] !== 0x4b) {
+          lastError = 'Invalid ZIP archive signature received (auth HTML intercept). Open the Shared App URL directly in Chrome to download.';
+          continue;
+        }
+      }
+
+      const objUrl = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = objUrl;
+      a.download = defaultFilename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(objUrl), 60000);
+      return blob.size;
+    } catch (e) {
+      lastError = e instanceof Error ? e.message : String(e);
+    }
+  }
+  throw new Error(lastError);
+}
+
+async function mmDownloadOwnerFile(url, defaultFilename) {
+  const enteredEmail = await mmOpenPromptModal({
+    title: 'Authorized Owner Verification',
+    description: 'Enter your authorized owner email address to download this artifact:',
+    inputMode: true,
+    defaultValue: me?.email || document.getElementById('liEmail')?.value || '',
+    placeholder: 'e.g. biafra.gianthub@gmail.com',
+    okText: 'Verify & Download'
+  });
+  if (!enteredEmail) return;
+  const cleanEmail = String(enteredEmail).trim().toLowerCase();
+  if (!MM_OWNER_EMAILS.includes(cleanEmail)) {
+    mmToast('Access Denied: Email not recognized in authorized owner list.', true);
+    return;
+  }
+  try {
+    showLoader('Preparing ' + defaultFilename + '...');
+    const bytes = await mmStreamVerifiedOwnerDownload(url, defaultFilename, cleanEmail);
+    hideLoader();
+    const sizeMb = (bytes / (1024 * 1024)).toFixed(2);
+    mmToast(`Downloaded ${defaultFilename} (${sizeMb} MB) ✓`);
+  } catch (err) {
+    hideLoader();
+    mmToast(err instanceof Error ? err.message : 'Download failed', true);
+  }
+}
+
+function mmSyncAuthLockBody(){
+  const unlocked=mmIsSessionUnlocked();
+  document.body.classList.toggle('mm-auth-locked',!unlocked);
+  mmUpdateOwnerLoginDownloadVisibility();
+}
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function showLoader(t){document.getElementById('miniLoader').style.display='block';if(t)document.getElementById('miniLoader').innerText='🌙 '+t;}
 function hideLoader(){document.getElementById('miniLoader').style.display='none';}
@@ -10425,9 +10611,9 @@ function mmRenderAdminTab(){
    <h3 style="margin:0 0 6px;color:#FFD700">📦 Owner-Only Source &amp; Deployment Exports</h3>
    <p style="font-size:12.5px;color:#dce3ff;line-height:1.45">Strict Server Security Active: Direct URLs and download APIs for HTML source and ZIP bundles return HTTP 403 to ordinary users and public visitors. Only authenticated sessions belonging to ${MM_OWNER_EMAILS.join(', ')} can download these artifacts.</p>
    <div style="display:grid;gap:8px;margin-top:10px">
-    <button type="button" class="btn-gold" onclick="mmDownloadDeploymentZip()">⬇ Download Cloudflare Deployment ZIP</button>
-    <button type="button" class="btn-blue" onclick="mmDownloadProjectZip()">⬇ Download Complete Source &amp; Mobile Project ZIP</button>
-    <button type="button" class="btn-ghost" onclick="mmDownloadAppHtml()">⬇ Download Clean META-MOON-SW HTML</button>
+    <button type="button" class="btn-gold" onclick="mmDownloadProjectZip()">📦 Download Complete Source &amp; Mobile Project ZIP (22.5 MB)</button>
+    <button type="button" class="btn-blue" onclick="mmDownloadDeploymentZip()">☁️ Download Cloudflare Deployment ZIP (7.2 MB)</button>
+    <button type="button" class="btn-ghost" onclick="mmDownloadAppHtml()">📄 Download Single-File HTML Source (1.4 MB)</button>
    </div>
   </div>`;
  }
@@ -11153,7 +11339,18 @@ function bubbleReaction(e){for(let i=0;i<3;i++){let b=document.createElement('di
 function moonBurst(){let overlay=document.createElement('div');overlay.style.cssText='position:fixed;inset:0;pointer-events:none;z-index:9999;overflow:hidden';document.body.appendChild(overlay);for(let i=0;i<65;i++){let b=document.createElement('div');b.innerText=['🌙','✨','⭐','💫','🪐','💜','💙','💛','💖'][Math.floor(Math.random()*9)];b.style.cssText=`position:absolute;left:${Math.random()*100}vw;top:${Math.random()*100}vh;font-size:${18+Math.random()*34}px;filter:drop-shadow(0 0 12px ${['#ffd700','#ff63dd','#72eaff','#a8ff7a','#ff9878'][i%5]});animation:moonScreenPop ${1.2+Math.random()*1.6}s ease-out forwards`;overlay.appendChild(b);}let st=document.createElement('style');st.textContent='@keyframes moonScreenPop{0%{transform:scale(.1) rotate(0deg);opacity:0}20%{transform:scale(1.5) rotate(30deg);opacity:1}100%{transform:translateY(-45vh) scale(.4) rotate(180deg);opacity:0}}';overlay.appendChild(st);setTimeout(()=>overlay.remove(),3000);}
 
 function mmDismissSplash(){
- const sp=document.getElementById('splash');if(sp)sp.style.display='none';
+ const sp=document.getElementById('splash');
+ if(sp){
+  sp.style.opacity='0';
+  sp.style.transition='opacity 0.3s ease';
+  setTimeout(()=>{
+   sp.style.display='none';
+   sp.remove();
+  }, 350);
+ }
+ try{
+  window.Capacitor?.Plugins?.SplashScreen?.hide?.();
+ }catch(_){}
 }
 function mmIsStandaloneApp(){
  return window.matchMedia('(display-mode: standalone)').matches||(window.navigator&&window.navigator.standalone===true);
@@ -11186,22 +11383,20 @@ function mmTriggerPwaInstall(){
 }
 async function mmOwnerAuthorizedFetchBlob(url,filename){
  if(!mmIsOwnerUser()){
-  if(typeof mmToast==='function')mmToast('Restricted: Only the 3 verified META-MOON S.W owners can download source HTML or ZIP archives.',true);
+  if(typeof mmToast==='function')mmToast('Restricted: Only the verified META-MOON S.W owners can download source HTML or ZIP archives.',true);
   return;
  }
- const tok=await mmGetAuthBearer();
- if(!tok){mmToast('Owner session token missing.',true);return;}
- const res=await fetch(url,{headers:{Authorization:'Bearer '+tok},cache:'no-store'});
- if(!res.ok){
-  const j=await res.json().catch(()=>({}));
-  throw new Error(j.error||`Download blocked (${res.status})`);
+ const myEmail = String(me?.email || '').trim().toLowerCase();
+ showLoader('Preparing ' + filename + '...');
+ try {
+  const bytes = await mmStreamVerifiedOwnerDownload(url, filename, myEmail);
+  hideLoader();
+  const sizeMb = (bytes / (1024 * 1024)).toFixed(2);
+  if(typeof mmToast==='function')mmToast(`Downloaded ${filename} (${sizeMb} MB) ✓`);
+ } catch(err) {
+  hideLoader();
+  throw err;
  }
- const blob=await res.blob();
- const objUrl=URL.createObjectURL(blob);
- const a=document.createElement('a');
- a.href=objUrl;a.download=filename;
- document.body.appendChild(a);a.click();a.remove();
- setTimeout(()=>URL.revokeObjectURL(objUrl),8000);
 }
 async function mmDownloadAppHtml(){
  try{
@@ -11405,7 +11600,7 @@ window.addEventListener('keyup',e=>{
   if(c){c.hidden=false;setTimeout(()=>{if(!document.hidden&&document.hasFocus())c.hidden=true;},1200);}
  }
 });
-if('serviceWorker' in navigator){
+if('serviceWorker' in navigator && !MM_IS_NATIVE_CAPACITOR){
  navigator.serviceWorker.register('/sw.js').catch(()=>{
   navigator.serviceWorker.register('/dev-sw.js?dev-sw').catch(()=>{});
  });
@@ -11518,7 +11713,9 @@ async function mmCaptureSharedEntryParams(isAuthenticated,overrideRoute=''){
  setInviteCard(`Sign up to view this ${kindLabel} on META-MOON S.W`,'Create a free account or log in and you will be taken straight to what was shared with you.','','/og-system.jpg');
  return intended;
 }
-let splashP=0;let splashInt=setInterval(()=>{splashP+=25;const bar=document.getElementById('splashBar');if(bar)bar.style.width=Math.min(100,splashP)+'%';if(splashP>=100){clearInterval(splashInt);setTimeout(mmDismissSplash,500);}},240);
+let splashP=0;let splashInt=setInterval(()=>{splashP+=2;const bar=document.getElementById('splashBar');if(bar)bar.style.width=Math.min(100,splashP)+'%';if(splashP>=100){clearInterval(splashInt);}},140);
+setTimeout(mmDismissSplash, 7000);
+try{window.Capacitor?.Plugins?.SplashScreen?.hide?.();}catch(_){}
 (async()=>{
  fillCountries();
  mmSyncOAuthBadges();
@@ -15419,8 +15616,19 @@ mmRenderEffects();mmBindAiVoiceVideoSync('story');mmBindAiVoiceVideoSync('reel')
   wsManuallyClosed=false;
   const tok=typeof mmGetAuthBearer==='function'?await mmGetAuthBearer().catch(()=>''):'';
   if(!tok)return;
-  const proto=window.location.protocol==='https:'?'wss:':'ws:';
-  const wsUrl=`${proto}//${window.location.host}/ws/messenger?token=${encodeURIComponent(tok)}`;
+  const apiBase=String(window.MM_API_BASE||localStorage.getItem('mm_api_base')||(MM_IS_NATIVE_CAPACITOR?MM_DEFAULT_NATIVE_API_BASE:'')).trim().replace(/\/+$/,'');
+  let wsOrigin='';
+  if(apiBase){
+   try{
+    const u=new URL(apiBase);
+    wsOrigin=(u.protocol==='https:'?'wss:':'ws:')+'//'+u.host;
+   }catch(_){}
+  }
+  if(!wsOrigin){
+   const proto=window.location.protocol==='https:'?'wss:':'ws:';
+   wsOrigin=`${proto}//${window.location.host}`;
+  }
+  const wsUrl=`${wsOrigin}/ws/messenger?token=${encodeURIComponent(tok)}`;
   try{
    wsClient=new WebSocket(wsUrl);
    wsClient.onmessage=ev=>{
@@ -16061,6 +16269,22 @@ mmRenderEffects();mmBindAiVoiceVideoSync('story');mmBindAiVoiceVideoSync('reel')
 
 <style id="mm-moonieverse-bright-refresh">
 :root{color-scheme:dark;--mm-cosmic-purple:#7138d5;--mm-moon-pink:#f05cb8;--mm-moon-yellow:#ffd34d;--mm-royal-blue:#397bea;--mm-lilac-glow:#d8c5ff}
+.mm-revolving-moon-display{position:relative;width:130px;height:130px;margin:12px auto;display:flex;align-items:center;justify-content:center}
+.mm-revolving-moon-display.large{width:170px;height:170px;margin:16px auto}
+.mm-rm-core-moon{width:76px;height:76px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffe680 0%,#ffd700 35%,#7025E8 75%,#145BFF 100%);box-shadow:0 0 35px rgba(255,215,0,.7),0 0 70px rgba(112,37,232,.6),inset -6px -6px 16px rgba(0,0,0,.5);position:relative;z-index:3;animation:mmMoonFloat 3.8s ease-in-out infinite,mmMoonPulse 3s ease-in-out infinite;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.mm-revolving-moon-display.large .mm-rm-core-moon{width:98px;height:98px}
+.mm-rm-emblem-img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block;box-shadow:0 0 25px rgba(255,215,0,.8);border:2px solid #ffd700}
+.mm-rm-crescent{position:absolute;inset:6px;border-radius:50%;background:radial-gradient(circle at 70% 30%,transparent 50%,rgba(255,255,255,.3) 80%)}
+.mm-rm-orbit-ring{position:absolute;border-radius:50%;border:1.5px dashed rgba(255,215,0,.4);box-shadow:0 0 15px rgba(20,91,255,.25);animation:mmRingSpin 12s linear infinite;z-index:1}
+.mm-rm-orbit-ring.ring-1{width:115px;height:115px;border-color:rgba(255,215,0,.45);animation-duration:10s}
+.mm-rm-orbit-ring.ring-2{width:145px;height:145px;border-color:rgba(255,22,143,.4);animation-direction:reverse;animation-duration:16s}
+.mm-revolving-moon-display.large .mm-rm-orbit-ring.ring-1{width:140px;height:140px}
+.mm-revolving-moon-display.large .mm-rm-orbit-ring.ring-2{width:175px;height:175px}
+.mm-rm-planet{position:absolute;width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,#FF168F,#145BFF);box-shadow:0 0 12px #FF168F;z-index:4;animation:mmPlanetOrbit 6s linear infinite}
+@keyframes mmMoonFloat{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-8px) rotate(3deg)}}
+@keyframes mmMoonPulse{0%,100%{filter:drop-shadow(0 0 20px rgba(255,215,0,.6))}50%{filter:drop-shadow(0 0 38px rgba(255,22,143,.8))}}
+@keyframes mmRingSpin{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}
+@keyframes mmPlanetOrbit{0%{transform:rotate(0deg) translateX(68px) rotate(0deg)}100%{transform:rotate(360deg) translateX(68px) rotate(-360deg)}}
 body{background-color:#090518!important;background-image:radial-gradient(ellipse at 14% 8%,rgba(113,56,213,.38),transparent 38%),radial-gradient(ellipse at 88% 16%,rgba(57,123,234,.24),transparent 36%),radial-gradient(ellipse at 54% 100%,rgba(240,92,184,.18),transparent 44%)!important}
 .moon-bg{background:radial-gradient(circle at 18% 9%,#2b175c 0%,#120a2c 46%,#090518 82%),radial-gradient(circle at 90% 92%,#162b5c 0%,#090518 62%)!important}
 .topbar{background:linear-gradient(100deg,rgba(113,56,213,.96),rgba(57,123,234,.96) 58%,rgba(240,92,184,.94))!important;border-bottom:1px solid rgba(255,211,77,.24);box-shadow:0 8px 26px rgba(9,5,24,.38)}

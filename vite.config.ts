@@ -25,6 +25,18 @@ export default defineConfig(() => {
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
           }
+          const distAiStudio = path.resolve(distDir, 'assets/aistudio');
+          if (fs.existsSync(distAiStudio)) {
+            fs.rmSync(distAiStudio, {recursive: true, force: true});
+          }
+          const distSrcImages = path.resolve(distDir, 'src/assets/images');
+          if (fs.existsSync(distSrcImages)) {
+            fs.rmSync(distSrcImages, {recursive: true, force: true});
+          }
+          for (const sampleFile of ['assets/metamoon-sample.jpg', 'assets/metamoon-combined-sample.jpg']) {
+            const p = path.resolve(distDir, sampleFile);
+            if (fs.existsSync(p)) fs.rmSync(p, {force: true});
+          }
         },
       },
     ],
