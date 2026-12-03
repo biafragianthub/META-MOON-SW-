@@ -1,0 +1,23 @@
+name: Extract Once
+on:
+  workflow_dispatch:
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract zip
+        run: |
+          ls -la *.zip || echo "no zip in root"
+          for z in *.zip; do echo "Unzipping $z"; unzip -o "$z"; done
+          rm -f *.zip
+          ls -la
+      - name: Commit extracted files
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add -A
+          git commit -m "Extract project files to root" || echo "nothing to commit"
+          git push
