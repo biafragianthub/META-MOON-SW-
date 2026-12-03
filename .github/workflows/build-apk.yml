@@ -13,7 +13,6 @@ jobs:
           java-version: 17
           distribution: temurin
       - run: unzip -o *.zip
-      - run: npm install
       - run: npm install --legacy-peer-deps
       - run: npx cap sync android
       - run: cd android && ./gradlew assembleDebug
