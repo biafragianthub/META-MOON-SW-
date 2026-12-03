@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">META-MOON S.W</string>
+    <string name="title_activity_main">META-MOON S.W</string>
+    <string name="package_name">com.metamoonsw.app</string>
+    <string name="custom_url_scheme">com.metamoonsw.app</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "META-MOON S.W",
+  "description": "Private creator network with Stories, Reels, Live Camera, Encrypted Chat, Global Trade Marketplace, Verified Jobs, and EJemma Multi-Currency Wallet.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "/",
+  "name": "META-MOON S.W",
+  "short_name": "META-MOON",
+  "description": "Sign Up & Join the META-MOONIEVERSE Social World — Stories, Reels, Live Camera, Encrypted Messenger, Global Trade Marketplace, Verified Jobs, and EJemma Wallet.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#090518",
+  "theme_color": "#090518",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
